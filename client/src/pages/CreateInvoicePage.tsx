@@ -3,6 +3,7 @@ import { itemsModule } from '@/lib/modules/itemsModule';
 import { partiesModule } from '@/lib/modules/partiesModule';
 import { invoicesModule } from '@/lib/modules/invoicesModule';
 import { discountTiersModule } from '@/lib/modules/discountTiersModule';
+import { PDFGenerator } from '@/lib/utils/pdfGenerator';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -324,9 +325,81 @@ export default function CreateInvoicePage() {
           </CardContent>
         </Card>
 
-        <div className="flex gap-4">
+        <div className="flex gap-2 flex-wrap">
           <Button onClick={handleCreateInvoice} className="bg-blue-600 hover:bg-blue-700">
             Create Invoice
+          </Button>
+          <Button
+            onClick={() => {
+              if (lineItems.length === 0) {
+                alert('Please add items first');
+                return;
+              }
+              const customer = customers.find((c) => c.code === selectedCustomer);
+              const invoiceData = {
+                invoiceNumber: `INV-${Date.now()}`,
+                date: invoiceDate,
+                partyName: customer?.name || '',
+                partyCode: selectedCustomer,
+                items: lineItems,
+                subtotal,
+                totalDiscount,
+                tax: 0,
+                total,
+              };
+              PDFGenerator.printInvoice(invoiceData);
+            }}
+            className="bg-purple-600 hover:bg-purple-700"
+          >
+            Print Invoice
+          </Button>
+          <Button
+            onClick={() => {
+              if (lineItems.length === 0) {
+                alert('Please add items first');
+                return;
+              }
+              const customer = customers.find((c) => c.code === selectedCustomer);
+              const invoiceData = {
+                invoiceNumber: `INV-${Date.now()}`,
+                date: invoiceDate,
+                partyName: customer?.name || '',
+                partyCode: selectedCustomer,
+                items: lineItems,
+                subtotal,
+                totalDiscount,
+                tax: 0,
+                total,
+              };
+              PDFGenerator.downloadInvoiceHTML(invoiceData);
+            }}
+            className="bg-green-600 hover:bg-green-700"
+          >
+            Export HTML
+          </Button>
+          <Button
+            onClick={() => {
+              if (lineItems.length === 0) {
+                alert('Please add items first');
+                return;
+              }
+              const customer = customers.find((c) => c.code === selectedCustomer);
+              const invoiceData = {
+                invoiceNumber: `INV-${Date.now()}`,
+                date: invoiceDate,
+                partyName: customer?.name || '',
+                partyCode: selectedCustomer,
+                items: lineItems,
+                subtotal,
+                totalDiscount,
+                tax: 0,
+                total,
+              };
+              PDFGenerator.downloadInvoiceCSV(invoiceData);
+            }}
+            className="bg-orange-600 hover:bg-orange-700"
+          >
+            Export CSV
           </Button>
           <Button
             variant="outline"

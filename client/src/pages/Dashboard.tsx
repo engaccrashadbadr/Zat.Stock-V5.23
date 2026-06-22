@@ -4,6 +4,7 @@
  */
 
 import { useEffect, useState } from 'react';
+import { useLocation } from 'wouter';
 import { stateManager } from '@/lib/stateManager';
 import { itemsModule } from '@/lib/modules/itemsModule';
 import { partiesModule } from '@/lib/modules/partiesModule';
@@ -12,6 +13,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function Dashboard() {
+  const [, navigate] = useLocation();
   const [isInitialized, setIsInitialized] = useState(false);
   const [stats, setStats] = useState<any>(null);
 
@@ -141,7 +143,7 @@ export default function Dashboard() {
               <p className="text-gray-600 mb-4 text-sm">
                 إدارة المنتجات والمخزون وحساب الأرصدة
               </p>
-              <Button className="w-full" variant="outline">
+              <Button className="w-full" variant="outline" onClick={() => navigate('/items')}>
                 الدخول
               </Button>
             </CardContent>
@@ -159,7 +161,7 @@ export default function Dashboard() {
               <p className="text-gray-600 mb-4 text-sm">
                 إدارة بيانات العملاء والموردين والأرصدة المالية
               </p>
-              <Button className="w-full" variant="outline">
+              <Button className="w-full" variant="outline" onClick={() => navigate('/discounts')}>
                 الدخول
               </Button>
             </CardContent>
@@ -177,7 +179,7 @@ export default function Dashboard() {
               <p className="text-gray-600 mb-4 text-sm">
                 إنشاء وحفظ فواتير المبيعات
               </p>
-              <Button className="w-full" variant="outline">
+              <Button className="w-full" variant="outline" onClick={() => navigate('/create-invoice')}>
                 الدخول
               </Button>
             </CardContent>
@@ -231,7 +233,7 @@ export default function Dashboard() {
               <p className="text-gray-600 mb-4 text-sm">
                 تقارير شاملة وتحليلات مالية
               </p>
-              <Button className="w-full" variant="outline">
+              <Button className="w-full" variant="outline" onClick={() => navigate('/reports')}>
                 الدخول
               </Button>
             </CardContent>
@@ -260,14 +262,14 @@ export default function Dashboard() {
             <CardHeader>
               <CardTitle className="flex items-center gap-2">
                 <span className="text-2xl">📑</span>
-                تقرير الفواتير
+                استيراد/تصدير
               </CardTitle>
             </CardHeader>
             <CardContent>
               <p className="text-gray-600 mb-4 text-sm">
-                البحث والفلترة في الفواتير
+                تحميل قوالب Excel وإعادة رفع البيانات
               </p>
-              <Button className="w-full" variant="outline">
+              <Button className="w-full" variant="outline" onClick={() => navigate('/import-export')}>
                 الدخول
               </Button>
             </CardContent>
