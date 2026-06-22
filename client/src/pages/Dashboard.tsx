@@ -69,7 +69,7 @@ export default function Dashboard() {
               </CardHeader>
               <CardContent>
                 <div className="text-2xl font-bold">
-                  {stats.totalSales.toLocaleString('ar-EG')} ريال
+                  {stats.totalSales.toLocaleString('ar-EG')} ج.م
                 </div>
                 <p className="text-xs text-gray-500 mt-1">
                   {stats.totalSalesInvoices} فاتورة
@@ -85,7 +85,7 @@ export default function Dashboard() {
               </CardHeader>
               <CardContent>
                 <div className="text-2xl font-bold">
-                  {stats.totalPurchases.toLocaleString('ar-EG')} ريال
+                  {stats.totalPurchases.toLocaleString('ar-EG')} ج.م
                 </div>
                 <p className="text-xs text-gray-500 mt-1">
                   {stats.totalPurchaseInvoices} فاتورة
@@ -101,7 +101,7 @@ export default function Dashboard() {
               </CardHeader>
               <CardContent>
                 <div className="text-2xl font-bold">
-                  {stats.inventoryValue.toLocaleString('ar-EG')} ريال
+                  {stats.inventoryValue.toLocaleString('ar-EG')} ج.م
                 </div>
                 <p className="text-xs text-gray-500 mt-1">
                   {allItems.length} صنف
@@ -117,7 +117,7 @@ export default function Dashboard() {
               </CardHeader>
               <CardContent>
                 <div className="text-2xl font-bold text-green-600">
-                  {stats.expectedProfit.toLocaleString('ar-EG')} ريال
+                  {stats.expectedProfit.toLocaleString('ar-EG')} ج.م
                 </div>
                 <p className="text-xs text-gray-500 mt-1">
                   {stats.profitMargin.toFixed(2)}%

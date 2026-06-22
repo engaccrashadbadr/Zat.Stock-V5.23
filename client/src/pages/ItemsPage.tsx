@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 import { itemsModule } from '@/lib/modules/itemsModule';
-import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 export default function ItemsPage() {
@@ -12,4 +11,43 @@ export default function ItemsPage() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-gray-50 p-8" dir="rtl">\n      <div className="max-w-7xl mx-auto">\n        <h1 className="text-3xl font-bold mb-8">Items Management</h1>\n        <Card>\n          <CardHeader>\n            <CardTitle>Items ({items.length})</CardTitle>\n          </CardHeader>\n          <CardContent>\n            <div className="overflow-x-auto">\n              <table className="w-full text-sm">\n                <thead>\n                  <tr className="border-b">\n                    <th className="text-left p-2">Name</th>\n                    <th className="text-left p-2">Code</th>\n                    <th className="text-left p-2">Unit</th>\n                    <th className="text-left p-2">Purchase</th>\n                    <th className="text-left p-2">Sale</th>\n                    <th className="text-left p-2">Balance</th>\n                  </tr>\n                </thead>\n                <tbody>\n                  {items.map((item) => (\n                    <tr key={item.code} className="border-b hover:bg-gray-50">\n                      <td className="p-2">{item.name}</td>\n                      <td className="p-2">{item.code}</td>\n                      <td className="p-2">{item.unit}</td>\n                      <td className="p-2">{item.purchasePrice}</td>\n                      <td className="p-2">{item.salePrice}</td>\n                      <td className="p-2 bg-green-50">{item.openingBalance}</td>\n                    </tr>\n                  ))}\n                </tbody>\n              </table>\n            </div>\n          </CardContent>\n        </Card>\n      </div>\n    </div>\n  );\n}
+    <div className="min-h-screen bg-gray-50 p-8" dir="rtl">
+      <div className="max-w-7xl mx-auto">
+        <h1 className="text-3xl font-bold mb-8">Items Management</h1>
+        <Card>
+          <CardHeader>
+            <CardTitle>Items ({items.length})</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <div className="overflow-x-auto">
+              <table className="w-full text-sm">
+                <thead>
+                  <tr className="border-b">
+                    <th className="text-left p-2">Name</th>
+                    <th className="text-left p-2">Code</th>
+                    <th className="text-left p-2">Unit</th>
+                    <th className="text-left p-2">Purchase</th>
+                    <th className="text-left p-2">Sale</th>
+                    <th className="text-left p-2">Balance</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {items.map((item) => (
+                    <tr key={item.code} className="border-b hover:bg-gray-50">
+                      <td className="p-2">{item.name}</td>
+                      <td className="p-2">{item.code}</td>
+                      <td className="p-2">{item.unit}</td>
+                      <td className="p-2">{item.purchasePrice}</td>
+                      <td className="p-2">{item.salePrice}</td>
+                      <td className="p-2 bg-green-50">{item.openingBalance}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </CardContent>
+        </Card>
+      </div>
+    </div>
+  );
+}
