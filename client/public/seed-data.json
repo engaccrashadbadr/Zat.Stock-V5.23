@@ -1,0 +1,320 @@
+{
+  "items": [
+    {
+      "name": "موبايل سامسونج A54",
+      "code": "PRD-001",
+      "gs1": "6291234567890",
+      "unit": "قطعة",
+      "purchasePrice": 8500.0,
+      "salePrice": 10500.0,
+      "openingBalance": 50.0
+    },
+    {
+      "name": "لابتوب ديل Inspiron",
+      "code": "PRD-002",
+      "gs1": "6291234567891",
+      "unit": "قطعة",
+      "purchasePrice": 18500.0,
+      "salePrice": 22000.0,
+      "openingBalance": 20.0
+    },
+    {
+      "name": "سماعات بلوتوث JBL",
+      "code": "PRD-003",
+      "gs1": "6291234567892",
+      "unit": "قطعة",
+      "purchasePrice": 450.0,
+      "salePrice": 650.0,
+      "openingBalance": 100.0
+    },
+    {
+      "name": "شاحن سريع 65W",
+      "code": "PRD-004",
+      "gs1": "6291234567893",
+      "unit": "قطعة",
+      "purchasePrice": 180.0,
+      "salePrice": 280.0,
+      "openingBalance": 200.0
+    },
+    {
+      "name": "كيبل USB-C 2م",
+      "code": "PRD-005",
+      "gs1": "6291234567894",
+      "unit": "قطعة",
+      "purchasePrice": 35.0,
+      "salePrice": 60.0,
+      "openingBalance": 300.0
+    },
+    {
+      "name": "ماوس لاسلكي لوجيتك",
+      "code": "PRD-006",
+      "gs1": "6291234567895",
+      "unit": "قطعة",
+      "purchasePrice": 120.0,
+      "salePrice": 190.0,
+      "openingBalance": 150.0
+    },
+    {
+      "name": "كيبورد ميكانيكي",
+      "code": "PRD-007",
+      "gs1": "6291234567896",
+      "unit": "قطعة",
+      "purchasePrice": 350.0,
+      "salePrice": 550.0,
+      "openingBalance": 80.0
+    },
+    {
+      "name": "شاشة 24 بوصة",
+      "code": "PRD-008",
+      "gs1": "6291234567897",
+      "unit": "قطعة",
+      "purchasePrice": 3200.0,
+      "salePrice": 4200.0,
+      "openingBalance": 30.0
+    },
+    {
+      "name": "هارد ديسك خارجي 1TB",
+      "code": "PRD-009",
+      "gs1": "6291234567898",
+      "unit": "قطعة",
+      "purchasePrice": 2100.0,
+      "salePrice": 2800.0,
+      "openingBalance": 40.0
+    },
+    {
+      "name": "راوتر واي فاي",
+      "code": "PRD-010",
+      "gs1": "6291234567899",
+      "unit": "قطعة",
+      "purchasePrice": 650.0,
+      "salePrice": 950.0,
+      "openingBalance": 60.0
+    },
+    {
+      "name": "باور بانك 20000mAh",
+      "code": "PRD-011",
+      "gs1": "6291234567900",
+      "unit": "قطعة",
+      "purchasePrice": 280.0,
+      "salePrice": 420.0,
+      "openingBalance": 120.0
+    },
+    {
+      "name": "كاميرا مراقبة",
+      "code": "PRD-012",
+      "gs1": "6291234567901",
+      "unit": "قطعة",
+      "purchasePrice": 1200.0,
+      "salePrice": 1800.0,
+      "openingBalance": 25.0
+    },
+    {
+      "name": "طابعة حبر",
+      "code": "PRD-013",
+      "gs1": "6291234567902",
+      "unit": "قطعة",
+      "purchasePrice": 1500.0,
+      "salePrice": 2100.0,
+      "openingBalance": 15.0
+    },
+    {
+      "name": "مكبر صوت ذكي",
+      "code": "PRD-014",
+      "gs1": "6291234567903",
+      "unit": "قطعة",
+      "purchasePrice": 900.0,
+      "salePrice": 1300.0,
+      "openingBalance": 40.0
+    },
+    {
+      "name": "ساعة ذكية",
+      "code": "PRD-015",
+      "gs1": "6291234567904",
+      "unit": "قطعة",
+      "purchasePrice": 1100.0,
+      "salePrice": 1600.0,
+      "openingBalance": 50.0
+    },
+    {
+      "name": "فلاشة 64GB",
+      "code": "PRD-016",
+      "gs1": "6291234567905",
+      "unit": "قطعة",
+      "purchasePrice": 85.0,
+      "salePrice": 140.0,
+      "openingBalance": 250.0
+    },
+    {
+      "name": "كيسة لابتوب 15.6",
+      "code": "PRD-017",
+      "gs1": "6291234567906",
+      "unit": "قطعة",
+      "purchasePrice": 150.0,
+      "salePrice": 250.0,
+      "openingBalance": 100.0
+    },
+    {
+      "name": "ستاند لابتوب",
+      "code": "PRD-018",
+      "gs1": "6291234567907",
+      "unit": "قطعة",
+      "purchasePrice": 200.0,
+      "salePrice": 320.0,
+      "openingBalance": 80.0
+    },
+    {
+      "name": "مروحة تبريد USB",
+      "code": "PRD-019",
+      "gs1": "6291234567908",
+      "unit": "قطعة",
+      "purchasePrice": 75.0,
+      "salePrice": 120.0,
+      "openingBalance": 150.0
+    },
+    {
+      "name": "محول HDMI",
+      "code": "PRD-020",
+      "gs1": "6291234567909",
+      "unit": "قطعة",
+      "purchasePrice": 120.0,
+      "salePrice": 200.0,
+      "openingBalance": 100.0
+    }
+  ],
+  "customers": [
+    {
+      "name": "محمد أحمد عبدالله",
+      "code": "CUS-001",
+      "type": "customer",
+      "phone": "01011111111",
+      "address": "القاهرة - المعادي",
+      "openingBalance": 0
+    },
+    {
+      "name": "أحمد سعيد محمود",
+      "code": "CUS-002",
+      "type": "customer",
+      "phone": "01022222222",
+      "address": "الجيزة - فيصل",
+      "openingBalance": 0
+    },
+    {
+      "name": "خالد محمود إبراهيم",
+      "code": "CUS-003",
+      "type": "customer",
+      "phone": "01033333333",
+      "address": "القاهرة - التجمع الخامس",
+      "openingBalance": 0
+    },
+    {
+      "name": "سامي علي حسن",
+      "code": "CUS-004",
+      "type": "customer",
+      "phone": "01044444444",
+      "address": "الإسكندرية - سموحة",
+      "openingBalance": 0
+    },
+    {
+      "name": "تامر وائل السيد",
+      "code": "CUS-005",
+      "type": "customer",
+      "phone": "01055555555",
+      "address": "المنصورة - الجامعة",
+      "openingBalance": 0
+    },
+    {
+      "name": "محمد كريم فؤاد",
+      "code": "CUS-006",
+      "type": "customer",
+      "phone": "01066666666",
+      "address": "طنطا - شارع الجيش",
+      "openingBalance": 0
+    },
+    {
+      "name": "أحمد ياسر محمد",
+      "code": "CUS-007",
+      "type": "customer",
+      "phone": "01077777777",
+      "address": "القاهرة - مصر الجديدة",
+      "openingBalance": 0
+    },
+    {
+      "name": "عمر خالد سمير",
+      "code": "CUS-008",
+      "type": "customer",
+      "phone": "01088888888",
+      "address": "الإسكندرية - محطة الرمل",
+      "openingBalance": 0
+    },
+    {
+      "name": "يوسف أحمد عبدالرحمن",
+      "code": "CUS-009",
+      "type": "customer",
+      "phone": "01099999999",
+      "address": "المنصورة - المشاية",
+      "openingBalance": 0
+    },
+    {
+      "name": "مصطفى علي حسين",
+      "code": "CUS-010",
+      "type": "customer",
+      "phone": "01100000000",
+      "address": "القاهرة - مدينة نصر",
+      "openingBalance": 0
+    }
+  ],
+  "suppliers": [
+    {
+      "name": "شركة التقنية المتحدة",
+      "code": "SUP-001",
+      "type": "supplier",
+      "phone": "01001234567",
+      "address": "القاهرة - مصر الجديدة",
+      "openingBalance": 0
+    },
+    {
+      "name": "مؤسسة الأمل للتجارة",
+      "code": "SUP-002",
+      "type": "supplier",
+      "phone": "01002345678",
+      "address": "القاهرة - مدينة نصر",
+      "openingBalance": 0
+    },
+    {
+      "name": "شركة النور للإلكترونيات",
+      "code": "SUP-003",
+      "type": "supplier",
+      "phone": "01003456789",
+      "address": "الجيزة - الدقي",
+      "openingBalance": 0
+    },
+    {
+      "name": "مؤسسة السلام التجارية",
+      "code": "SUP-004",
+      "type": "supplier",
+      "phone": "01004567890",
+      "address": "الإسكندرية - العصافرة",
+      "openingBalance": 0
+    },
+    {
+      "name": "شركة المستقبل للاستيراد",
+      "code": "SUP-005",
+      "type": "supplier",
+      "phone": "01005678901",
+      "address": "بورسعيد - المنطقة الحرة",
+      "openingBalance": 0
+    }
+  ],
+  "salesArchive": [],
+  "purchaseArchive": [],
+  "proformas": [],
+  "paymentVouchers": [],
+  "collectionVouchers": [],
+  "lastInvoiceNumbers": {
+    "sales": 0,
+    "purchase": 0,
+    "proforma": 0,
+    "payment": 0,
+    "collection": 0
+  }
+}
