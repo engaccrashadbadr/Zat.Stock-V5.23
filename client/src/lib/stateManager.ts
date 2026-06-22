@@ -87,6 +87,7 @@ export interface AppState {
   proformas: Proforma[];
   paymentVouchers: Voucher[];
   collectionVouchers: Voucher[];
+  discountTiers?: any[];
   lastInvoiceNumbers: {
     sales: number;
     purchase: number;
